@@ -1,0 +1,39 @@
+/* Swiper wrapper like your old code */
+.viewhomes-swiper-wrapper {
+  position: relative;
+  width: 100%;
+  padding-bottom: 60px;
+}
+
+.viewhomes-swiper-wrapper .swiper {
+  padding-bottom: 40px;
+}
+
+.viewhomes-swiper-wrapper .swiper-slide {
+  display: flex;
+  justify-content: center;
+}
+
+/* navigation arrows */
+.viewhomes-swiper-wrapper .swiper-button-next,
+.viewhomes-swiper-wrapper .swiper-button-prev {
+  color: #13118a !important;
+  font-weight: bold;
+}
+
+/* pagination bullets */
+.viewhomes-swiper-wrapper .swiper-pagination-bullet {
+  background: #13118a !important;
+}
+
+.viewhomes-swiper-wrapper .swiper-pagination-bullet-active {
+  background: #13118a !important;
+}
+
+/* hide arrows on small screens like your old code */
+@media (max-width: 500px) {
+  .viewhomes-swiper-wrapper .swiper-button-next,
+  .viewhomes-swiper-wrapper .swiper-button-prev {
+    display: none;
+  }
+}
